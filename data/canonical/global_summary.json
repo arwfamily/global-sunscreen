@@ -3,11 +3,11 @@
   "AU": 501,
   "CA": 1925,
   "KR": 143,
-  "US": 9353
+  "US": 9359
  },
- "total_products": 11510,
- "total_with_full_ingredients": 11439,
- "distinct_ingredients_after_normalisation": 6744,
+ "total_products": 11516,
+ "total_with_full_ingredients": 11445,
+ "distinct_ingredients_after_normalisation": 6745,
  "ingredients_present_in_every_jurisdiction": [
   "1,2-hexanediol",
   "acrylates copolymer",
@@ -163,19 +163,19 @@
   ],
   [
    "glycerin",
-   6220
-  ],
-  [
-   "phenoxyethanol",
-   4425
+   6229
   ],
   [
    "tocopheryl acetate",
-   4424
+   4428
+  ],
+  [
+   "phenoxyethanol",
+   4427
   ],
   [
    "dimethicone",
-   4261
+   4270
   ],
   [
    "tocopherol",
@@ -183,99 +183,99 @@
   ],
   [
    "caprylic/capric triglyceride",
-   3396
+   3405
   ],
   [
    "caprylyl glycol",
-   3379
+   3375
   ],
   [
    "xanthan gum",
-   3304
+   3308
   ],
   [
    "ethylhexylglycerin",
-   2995
+   2998
   ],
   [
    "disodium edta",
-   2895
+   2898
   ],
   [
    "butyloctyl salicylate",
-   2797
+   2795
   ],
   [
    "silica",
-   2749
+   2744
   ],
   [
    "iron oxide",
-   2557
+   2556
   ],
   [
    "butylene glycol",
-   2463
+   2462
   ],
   [
    "polyhydroxystearic acid",
-   2354
+   2363
   ],
   [
    "aloe barbadensis leaf",
-   2340
+   2324
   ],
   [
    "triethoxycaprylylsilane",
-   2263
+   2270
   ],
   [
    "cetearyl alcohol",
-   2161
+   2154
   ],
   [
    "stearic acid",
-   2029
+   2031
   ],
   [
    "sodium chloride",
-   1867
+   1866
   ],
   [
    "propanediol",
-   1768
+   1763
   ],
   [
    "alkyl (c12-15) benzoate",
-   1710
+   1705
   ],
   [
    "alcohol",
-   1471
-  ],
-  [
-   "glyceryl monostearate",
-   1428
+   1480
   ],
   [
    "mica",
-   1424
+   1426
+  ],
+  [
+   "glyceryl monostearate",
+   1423
   ],
   [
    "shea butter",
-   1354
+   1341
   ],
   [
    "tetrahexyldecyl ascorbate",
-   1330
+   1332
   ],
   [
    "1,2-hexanediol",
-   1307
+   1311
   ],
   [
    "cetyl alcohol",
-   1219
+   1218
   ],
   [
    "pentylene glycol",
@@ -283,39 +283,39 @@
   ],
   [
    "sodium benzoate",
-   1166
+   1163
   ],
   [
    "peg-100 stearate",
-   1150
+   1148
   ],
   [
    "potassium sorbate",
-   1109
+   1104
   ],
   [
    "niacinamide",
-   1100
+   1099
   ],
   [
    "propylene glycol",
-   1084
+   1081
   ],
   [
    "lecithin",
-   1083
-  ],
-  [
-   "titanium dioxide",
    1078
   ],
   [
    "dimethicone/vinyl dimethicone crosspolymer (soft particle)",
-   1076
+   1078
+  ],
+  [
+   "titanium dioxide",
+   1072
   ],
   [
    "aluminum hydroxide",
-   1066
+   1062
   ]
  ],
  "per_jurisdiction": {
@@ -329,7 +329,7 @@
    "zinc_median_percent": 22.75,
    "zinc_median_is_estimate": false,
    "publishes": "actives with mg/g, excipients alphabetical (hand-read from PDFs)",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-02",
    "shared_formulation": {
     "clusters": 86,
     "products": 233,
@@ -365,7 +365,7 @@
    "zinc_median_percent": 19.2,
    "zinc_median_is_estimate": false,
    "publishes": "no concentrations; full list in legally-mandated descending order",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-02",
    "shared_formulation": {
     "clusters": 11,
     "products": 23,
@@ -374,21 +374,21 @@
    }
   },
   "US": {
-   "products": 9353,
-   "with_full_ingredients": 9295,
-   "mineral_only": 3824,
-   "licence_or_listing_active": 9353,
-   "baby_labelled": 579,
+   "products": 9359,
+   "with_full_ingredients": 9301,
+   "mineral_only": 3821,
+   "licence_or_listing_active": 9359,
+   "baby_labelled": 578,
    "median_ingredients": 25,
    "zinc_median_percent": 13.2,
    "zinc_median_is_estimate": true,
    "publishes": "label-verified inactive list (printed Drug Facts + SPL table, label order) from the US release; active % w/w from the printed Drug Facts panel",
-   "last_verified": "2026-11-30",
+   "last_verified": "2026-12-02",
    "shared_formulation": {
-    "clusters": 822,
-    "products": 2639,
-    "cross_company_clusters": 323,
-    "cross_company_products": 1129
+    "clusters": 823,
+    "products": 2643,
+    "cross_company_clusters": 325,
+    "cross_company_products": 1133
    }
   }
  },

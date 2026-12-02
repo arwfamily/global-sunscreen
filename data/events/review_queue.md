@@ -317,3 +317,29 @@
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5cd3834a-a47f-dc91-e063-6294a90a7d7e
 - **[US] STRIVECTIN ADVANCED RETINOL DAILY REPAIR MOISTURIZER SPF30 (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) LOTION** (US:SPL-cfbdbba8-a739-fd32-e053-2a95a90a6f31, sev 1) — STRIVECTIN OPERATING COMPANY, INC.
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfbdbba8-a739-fd32-e053-2a95a90a6f31
+
+## 2026-12-02
+
+- **[US] ANDALOU AGE DEFYING BEAUTY BALM NATURAL TINT SPF 30 (ZINC OXIDE) LOTION** (US:SPL-16ca3790-9973-4a04-a43c-e0f7b384f147, sev 2) — ANDALOU NATURALS
+  - added: coenzyme q10, (2z)
+  - removed: hyaluronate sodium, tocopherol
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16ca3790-9973-4a04-a43c-e0f7b384f147
+- **[US] TARGET UP AND UP SPF 50 MINERAL ZINC OXIDE SUNSCREEN (ZINC OXIDE) SPRAY** (US:SPL-22f9044a-f54c-b34b-e063-6394a90a88ee, sev 2) — TARGET CORPORATION
+  - added: dimethicone
+  - removed: hexamethyldisiloxane
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22f9044a-f54c-b34b-e063-6394a90a88ee
+- **[US] SUN SHIELD MINERAL BROAD SPECTRUM SPF 50 SUNSCREEN (TITANIUM DIOXIDE AND ZINC OXIDE) LOTION** (US:SPL-c0d229c8-ff22-47ca-9aed-8e3bdebc3fb1, sev 2) — OBAGI COSMECEUTICALS LLC
+  - added: ethylhexylglycerin, phenoxyethanol, tocopherol
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0d229c8-ff22-47ca-9aed-8e3bdebc3fb1
+- **[US] COPPERTONE WATERBABIES SUNSCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 9%, OCTISALATE 4.5%, OCTOCRYLENE 9%) LOTION** (US:SPL-d915cb28-2813-5a38-e053-2a95a90a45c6, sev 2) — BEIERSDORF INC
+  - added: acrylates/c10-30 alkyl acrylate crosspolymer, aloe barbadensis leaf juice, disodium edta, pentylene glycol, vinylpyrrolidone/eicosene copolymer
+  - removed: allyl sucrose crosslinked, aloe barbadensis leaf, disodium edta-copper, eicosyl povidone, fragrance clean orc0600327, sodium ascorbyl phosphate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d915cb28-2813-5a38-e053-2a95a90a45c6
+- **[US] ENVIRON SKIN CARE RAD SHIELD MINERAL SUNSCREEN SPF 30 (SUNSCREEN) CREAM** (US:SPL-3778547e-11a8-3b30-e063-6394a90ab5b1, sev 1) — ENVIRON SKIN CARE (PTY) LTD
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3778547e-11a8-3b30-e063-6394a90ab5b1
+- **[US] CELIMAX PORE SKIN CLARIFYING DAILY SUNSCREEN (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) CREAM** (US:SPL-4edac8d8-523f-8b8b-e063-6294a90a1a25, sev 1) — ABSORBLAB CO., LTD
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4edac8d8-523f-8b8b-e063-6294a90a1a25
+- **[US] ZECU (BEMOTRIZINOL, OCTINOXATE, TITANIUM DIOXIDE) LOTION** (US:SPL-6067fd5d-a94b-443f-e063-6294a90a084f, sev 1) — ZECU COSMETICS LLC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6067fd5d-a94b-443f-e063-6294a90a084f
+- **[US] YSE BEAUTY INSTANT GLOW TRIO (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) KIT** (US:SPL-6742e089-565a-40bc-8ffa-ec06e7986028, sev 1) — MSS BEAUTY, INC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6742e089-565a-40bc-8ffa-ec06e7986028
