@@ -343,3 +343,14 @@
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6067fd5d-a94b-443f-e063-6294a90a084f
 - **[US] YSE BEAUTY INSTANT GLOW TRIO (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) KIT** (US:SPL-6742e089-565a-40bc-8ffa-ec06e7986028, sev 1) — MSS BEAUTY, INC
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6742e089-565a-40bc-8ffa-ec06e7986028
+
+## 2026-12-08
+
+- **[US] COPPERTONE SPORT MINERAL SUNSCREEN SPF 50 (ZINC OXIDE) AEROSOL, SPRAY** (US:SPL-b6861830-fdad-3829-e053-2a95a90a0971, sev 2) — BEIERSDORF INC
+  - added: dimethicone, ethylhexyl pelargonate, water, yellow wax
+  - removed: dimethicone-1000, synthetic beeswax
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6861830-fdad-3829-e053-2a95a90a0971
+- **[US] COPPERTONE KIDS SUNSCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) SPRAY** (US:SPL-c05388dc-4282-ee79-e053-2a95a90a376a, sev 2) — BEIERSDORF INC.
+  - added: acrylate/isobutyl methacrylate/n-tert-octylacrylamide copolymer, isobutane
+  - removed: acrylates crosspolymer-6, ascorbyl palmitate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c05388dc-4282-ee79-e053-2a95a90a376a
