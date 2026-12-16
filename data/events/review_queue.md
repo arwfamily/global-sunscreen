@@ -354,3 +354,145 @@
   - added: acrylate/isobutyl methacrylate/n-tert-octylacrylamide copolymer, isobutane
   - removed: acrylates crosspolymer-6, ascorbyl palmitate
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c05388dc-4282-ee79-e053-2a95a90a376a
+
+## 2026-12-16
+
+- **[US] POOLSIDE HOT HEAD SPF 30 HAIR AND SCALP SUNSCREEN MIST (HOMOSALATE, OCTOCRYLENE, OCTISALATE, AVOBENZONE) LIQUID** (US:SPL-42c8fd50-73c6-480b-9d7e-31157e586929, sev 4) — I WORLD LLC
+  - octisalate: 4.0% → 5.0%
+  - octocrylene: 4.5% → 10.0%
+  - homosalate: 5.0% → 15.0%
+  - added: alcohol, butyloctyl salicylate, cetrimonium chloride, isododecane
+  - removed: 3-((l-menthyl)oxy)propane-1,2-diol, U:767IP0Y5NH, aluminum hydroxide, bht, glyceryl monocaprylate, menthol, octyldodecanol, sodium chloride, sodium sulfate, tocopherol, vp/hexadecene copolymer, water
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c8fd50-73c6-480b-9d7e-31157e586929
+- **[US] TIZO PHOTOCEUTICAL AM REPLENISH - TINTED (ZINC OXIDE) CREAM** (US:SPL-2cc73c4f-30ea-0a51-e063-6394a90ac9a4, sev 2) — FALLIEN COSMECEUTICALS, LTD
+  - added: iron oxide, iron oxide
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cc73c4f-30ea-0a51-e063-6394a90ac9a4
+- **[US] TIZO3 (TITANIUM DIOXIDE, ZINC OXIDE) CREAM** (US:SPL-2e53defe-98a3-4689-8763-35d76b5701c3, sev 2) — FALLIEN COSMECEUTICALS LTD.
+  - added: aluminum oxide, dimethicone, iron oxide, iron oxide, iron oxide
+  - removed: aluminum hydroxide, brown iron oxide, dimethicone-20
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e53defe-98a3-4689-8763-35d76b5701c3
+- **[US] ULTIMATE MIRACLE WORKER MULTI-REJUVENATING SPF 30 (AVOBENZONE, OCTINOXATE, OCTOCRYLENE) CREAM** (US:SPL-4387abab-ee1c-4e93-bea9-01624e8b4832, sev 2) — PHILOSOPHY, INC.
+  - added: trolamine
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4387abab-ee1c-4e93-bea9-01624e8b4832
+- **[US] ATTITUDE SUNLY MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK** (US:SPL-43f43c5a-2680-f549-e063-6394a90aade3, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43f43c5a-2680-f549-e063-6394a90aade3
+- **[US] ATTITUDE SUNLY BABY MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK** (US:SPL-44853202-6873-0bc8-e063-6394a90a05f0, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44853202-6873-0bc8-e063-6394a90a05f0
+- **[US] ATTITUDE SUNLY KIDS MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK** (US:SPL-4494bea6-ab1f-aae6-e063-6394a90a184d, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4494bea6-ab1f-aae6-e063-6394a90a184d
+- **[US] ATTITUDE SUNLY MINERAL SUNSCREEN STICK SPF 50 TROPICAL COCO (ZINC OXIDE) STICK** (US:SPL-44954d7c-2a78-3df4-e063-6294a90ab56f, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: benzyl acetate, calcium sodium borosilicate
+  - removed: 3-hexenyl salicylate, cis, calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44954d7c-2a78-3df4-e063-6294a90ab56f
+- **[US] ATTITUDE SENSITIVE NATURAL MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK** (US:SPL-4495a302-51b9-3bf2-e063-6294a90a7e4f, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4495a302-51b9-3bf2-e063-6294a90a7e4f
+- **[US] ATTITUDE SUNLY MINERAL SUNSCREEN SPRAYER SPF 50 UNSCENTED (ZINC OXIDE) SPRAY** (US:SPL-4499bcda-f0ba-878e-e063-6394a90a5fc0, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4499bcda-f0ba-878e-e063-6394a90a5fc0
+- **[US] ATTITUDE SUNLY BABY MINERAL SUNSCREEN SPRAYER SPF 50 UNSCENTED (ZINC OXIDE) SPRAY** (US:SPL-44a94a24-e292-41e6-e063-6394a90abe47, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44a94a24-e292-41e6-e063-6394a90abe47
+- **[US] ATTITUDE SUNLY KIDS MINERAL SUNSCREEN SPRAYER SPF 50 UNSCENTED (ZINC OXIDE) SPRAY** (US:SPL-44a9838e-06a6-5a98-e063-6394a90aaba1, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44a9838e-06a6-5a98-e063-6394a90aaba1
+- **[US] ATTITUDE SUNLY MINERAL SUNSCREEN SPRAYER SPF 50 TROPICAL COCO (ZINC OXIDE) SPRAY** (US:SPL-44a98951-6b25-6ee7-e063-6394a90a5433, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: benzyl acetate, calcium sodium borosilicate
+  - removed: 3-hexenyl salicylate, cis, calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44a98951-6b25-6ee7-e063-6394a90a5433
+- **[US] ATTITUDE SENSITIVE NATURAL MINERAL SUNSCREEN SPRAYER SPF 50 UNSCENTED (ZINC OXIDE) SPRAY** (US:SPL-44a9d7c1-a4cf-d7bb-e063-6394a90a1f47, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44a9d7c1-a4cf-d7bb-e063-6394a90a1f47
+- **[US] ATTITUDE SUNLY KIDS MINERAL SUNSCREEN SPRAYER SPF 50 WATERMELON AND COCO (ZINC OXIDE) SPRAY** (US:SPL-44aa1349-e3f1-9b80-e063-6294a90a0fbd, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44aa1349-e3f1-9b80-e063-6294a90a0fbd
+- **[US] ATTITUDE SUNLY MINERAL SUNSCREEN SPRAYER SPF 50 SUN KISSED VANILLA (ZINC OXIDE) SPRAY** (US:SPL-44aa529b-2077-3660-e063-6394a90aa405, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: alpha-damascone, (e), calcium sodium borosilicate, pentadecalactone, phenethyl acetate, vanillin
+  - removed: 3-hexenyl salicylate, cis, calcium aluminum borosilicate, gamma-octalactone, p-anisaldehyde
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44aa529b-2077-3660-e063-6394a90aa405
+- **[US] ATTITUDE SUNLY MINERAL SUNSCREEN SPF 50 UNSCENTED (ZINC OXIDE) CREAM** (US:SPL-44aaa3c8-ccc4-ae93-e063-6394a90aedc5, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate, jojoba oil, randomized, polyglyceryl-6 polyhydroxystearate
+  - removed: calcium aluminum borosilicate, jojoba oil, polyglyceryl-2 dipolyhydroxystearate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44aaa3c8-ccc4-ae93-e063-6394a90aedc5
+- **[US] ATTITUDE SUNLY BABY MINERAL SUNSCREEN SPF 50 UNSCENTED (ZINC OXIDE) CREAM** (US:SPL-44aba591-04da-fe09-e063-6394a90a912a, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate, jojoba oil, randomized, polyglyceryl-6 polyhydroxystearate
+  - removed: calcium aluminum borosilicate, jojoba oil, polyglyceryl-2 dipolyhydroxystearate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44aba591-04da-fe09-e063-6394a90a912a
+- **[US] ATTITUDE SUNLY KIDS MINERAL SUNSCREEN SPF 50 UNSCENTED (ZINC OXIDE) CREAM** (US:SPL-44aba6d7-7989-0637-e063-6394a90a6c8f, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate, jojoba oil, randomized, polyglyceryl-6 polyhydroxystearate
+  - removed: calcium aluminum borosilicate, jojoba oil, polyglyceryl-2 dipolyhydroxystearate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44aba6d7-7989-0637-e063-6394a90a6c8f
+- **[US] ATTITUDE SUNLY MINERAL SUNSCREEN SPF 50 TROPICAL COCO (ZINC OXIDE) CREAM** (US:SPL-44abca13-8ba9-8925-e063-6294a90accb5, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: benzyl acetate, calcium sodium borosilicate, jojoba oil, randomized, polyglyceryl-6 polyhydroxystearate
+  - removed: 3-hexenyl salicylate, cis, calcium aluminum borosilicate, jojoba oil, polyglyceryl-2 dipolyhydroxystearate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44abca13-8ba9-8925-e063-6294a90accb5
+- **[US] ATTITUDE SENSITIVE NATURAL BABY MINERAL SUNSCREEN SPF 50 UNSCENTED (ZINC OXIDE) CREAM** (US:SPL-44abdfe1-ea6b-a158-e063-6294a90a3eb8, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate, jojoba oil, randomized, polyglyceryl-6 polyhydroxystearate
+  - removed: calcium aluminum borosilicate, jojoba oil, polyglyceryl-2 dipolyhydroxystearate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44abdfe1-ea6b-a158-e063-6294a90a3eb8
+- **[US] ATTITUDE SUNLY MINERAL SUNSCREEN FACE STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK** (US:SPL-44acf513-ffe6-888c-e063-6394a90a9c5c, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44acf513-ffe6-888c-e063-6394a90a9c5c
+- **[US] ATTITUDE SUNLY BABY MINERAL SUNSCREEN FACE STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK** (US:SPL-450e52a9-5a6b-112f-e063-6394a90af7ca, sev 2) — 9055-7588 QU&EACUTE;BEC INC.DBA ATTITUDE
+  - added: calcium sodium borosilicate
+  - removed: calcium aluminum borosilicate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=450e52a9-5a6b-112f-e063-6394a90af7ca
+- **[US] SANTAL BLOOM SUNSCREEN BODY BROAD SPECTRUM SPF 50 (SUNSCREEN) OIL** (US:SPL-4b9ac780-ef7d-42fc-e063-6394a90ad62f, sev 2) — SALTAIR BODY LLC
+  - added: alkyl (c12-15) benzoate, iron oxide, kukui nut oil, sunflower oil, tocopheryl acetate
+  - removed: aleurites moluccana seed, benzyl salicylate, c12-15 alcohols, helianthus annuus whole, tocopheryl acetate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b9ac780-ef7d-42fc-e063-6394a90ad62f
+- **[US] PINK BEACH SUNSCREEN BODY BROAD SPECTRUM SPF 50 (SUNSCREEN) OIL** (US:SPL-4b9b36a6-4da9-8439-e063-6394a90aa86b, sev 2) — SALTAIR BODY LLC
+  - added: alkyl (c12-15) benzoate, kukui nut oil, sunflower oil, tocopheryl acetate
+  - removed: aleurites moluccana seed, c12-15 alcohols, helianthus annuus whole, tocopheryl acetate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b9b36a6-4da9-8439-e063-6394a90aa86b
+- **[US] SALT WATER VANILLA SUNSCREEN BODY BROAD SPECTRUM SPF 50 (SUNSCREEN) OIL** (US:SPL-4fae649d-f60e-0275-e063-6294a90a1ea5, sev 2) — SALTAIR BODY LLC
+  - added: alkyl (c12-15) benzoate, kukui nut oil, sunflower oil, tocopheryl acetate
+  - removed: aleurites moluccana seed, c12-15 alcohols, helianthus annuus whole, tocopheryl acetate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fae649d-f60e-0275-e063-6294a90a1ea5
+- **[US] COPPERTONE SPORT SUNCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) AEROSOL, SPRAY** (US:SPL-cc43f433-51ff-ed6a-e053-2a95a90ad3c5, sev 2) — BEIERSDORF INC
+  - removed: ascorbyl palmitate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cc43f433-51ff-ed6a-e053-2a95a90ad3c5
+- **[US] COPPERTONE TANNING SUNSCREEN SPF 15 (AVOBENZONE 2%, OCTISALATE 4.5%, OCTOCRYLENE 7%) AEROSOL** (US:SPL-cc5dafd4-dfd4-d310-e053-2995a90a82a8, sev 2) — BEIERSDORF INC
+  - added: isobutane
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cc5dafd4-dfd4-d310-e053-2995a90a82a8
+- **[US] COPPERTONE WATERBABIES SUNSCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 9%, OCTISALATE 4.5%, OCTOCRYLENE 9%) AEROSOL, SPRAY** (US:SPL-d53e1253-f6a4-4f3d-e053-2a95a90a79ed, sev 2) — BEIERSDORF INC
+  - added: acrylates/c10-30 alkyl acrylate crosspolymer, butylene glycol, disodium edta
+  - removed: U:U990QE4LKP, disodium edta-copper
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d53e1253-f6a4-4f3d-e053-2a95a90a79ed
+- **[US] MINERAL SUN DROPS (ZINC OXIDE) LOTION** (US:SPL-d8acda81-4430-42f8-be56-d28bb010e630, sev 2) — SYNCHRONICITY SPA, INC. DBA SUNTEGRITY
+  - added: methyl dihydroabietate, soybean oil, tocopherol
+  - removed: hydrogenated methyl abietate, tocopherol
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8acda81-4430-42f8-be56-d28bb010e630
+- **[US] SHEER PROTECTION SPF 30 (ZINC OXIDE) CREAM** (US:SPL-0450dcc9-3f8f-e2c2-e063-6294a90af60b, sev 1) — SKIN SCRIPT, LLC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0450dcc9-3f8f-e2c2-e063-6294a90af60b
+- **[US] ESPOIR WATER SPLASH SUN SERUM (HOMOSALATE, OCTOCRYLENE, OCTISALATE, AVOBENZONE) LOTION** (US:SPL-1c4e7ba2-05e8-f949-e063-6394a90a699d, sev 1) — ESPOIR CORPORATION
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c4e7ba2-05e8-f949-e063-6394a90a699d
+- **[US] BIRCH JUICE MOISTURIZING UVLOCK SUNSTICK SPF 50 BROAD SPECTRUM (HOMOSALATE, OCTOCRYLENE, OCTISALATE, AVOBENZONE) STICK** (US:SPL-26442417-f238-1fc3-e063-6394a90a6f82, sev 1) — SEORIN COMPANY CO., LTD.
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26442417-f238-1fc3-e063-6394a90a6f82
+- **[US] ADVANCED PROTECTION SUNSCREEN SPF-30 (OCTINOXATE, OCTISALATE, ZINC OXIDE) LOTION** (US:SPL-2f8bbd08-d199-03bd-e063-6294a90adfac, sev 1) — BOTANICAL SCIENCE, INC.
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f8bbd08-d199-03bd-e063-6294a90adfac
+- **[US] LERINN ZINCPURE SUNMILK SPF 50 (ZINC OXIDE) CREAM** (US:SPL-32717b49-729c-a229-e063-6394a90a18fb, sev 1) — SERRINA LIN SKINCARE INC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32717b49-729c-a229-e063-6394a90a18fb
+- **[US] ABIB QUICK AND AIRY SUNSTICK DUO SET (HOMOSALATE, OCTOCRYLENE,OCTISALATE,AVOBENZONE) KIT** (US:SPL-34292261-4d05-e07d-e063-6294a90a4741, sev 1) — FOURCOMPANY CO., LTD.
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34292261-4d05-e07d-e063-6294a90a4741
+- **[US] CUROLOGY DAILY MOISTURIZING (AVOBENZONE, HOMOSALATE, OCTOCRYLENE, OCTISALATE) CREAM** (US:SPL-3c1967fc-bb89-2f7e-e063-6394a90a2512, sev 1) — CUROLOGY, INC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c1967fc-bb89-2f7e-e063-6394a90a2512
+- **[US] POOLSIDE HOT HEAD SPF 30 HAIR SCALP SUNSCREEN MIST (HOMOSALATE , OCTOCRYLENE , OCTISALATE , AVOBENZONE) SPRAY** (US:SPL-4517da75-c91a-1f93-e063-6394a90a65ac, sev 1) — LONGWAY TECHNOLOGY(GUANGZHOU)CO.,LTD.
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4517da75-c91a-1f93-e063-6394a90a65ac
+- **[US] EVA CLAIRE NATURAL PROFESSIONAL SUNSCREEN (AVOBENZONE, HOMOSALATE, OCTOCRYLENE, OCTISALATE) CREAM** (US:SPL-4a870452-cac2-4d2c-e063-6294a90abb07, sev 1) — EVA CLAIRE COSMETICS CO., LTD.
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a870452-cac2-4d2c-e063-6294a90abb07
+- **[US] SILKSCREEN SHEER TINT MINERAL LIGHT-MEDIUM (TITANIUM DIOXIDE, ZINC OXIDE) CREAM SILKSCREEN SHEER TINT MINERAL MEDIUM-DARK (TITANIUM DIOXIDE, ZINC OXIDE) CREAM** (US:SPL-4ddbe349-6880-a5fc-e063-6294a90a275c, sev 1) — CUROLOGY
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ddbe349-6880-a5fc-e063-6294a90a275c
