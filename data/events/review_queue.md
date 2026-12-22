@@ -496,3 +496,36 @@
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a870452-cac2-4d2c-e063-6294a90abb07
 - **[US] SILKSCREEN SHEER TINT MINERAL LIGHT-MEDIUM (TITANIUM DIOXIDE, ZINC OXIDE) CREAM SILKSCREEN SHEER TINT MINERAL MEDIUM-DARK (TITANIUM DIOXIDE, ZINC OXIDE) CREAM** (US:SPL-4ddbe349-6880-a5fc-e063-6294a90a275c, sev 1) — CUROLOGY
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ddbe349-6880-a5fc-e063-6294a90a275c
+
+## 2026-12-22
+
+- **[US] LIVE TINTED HUEGUARD SKIN TINT (ZINC OXIDE) LOTION** (US:SPL-0ff39ab1-e8d3-cad9-e063-6394a90af0eb, sev 2) — LIVE TINTED
+  - added: citric acid monohydrate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ff39ab1-e8d3-cad9-e063-6394a90af0eb
+- **[US] SUNFORGETTABLE TOTAL PROTECTION SHEET MATTE SUNSCREEN SPF 30 (ZINC OXIDE) POWDER** (US:SPL-5b6f906e-6620-48b0-9c39-0eb1c8dc1c63, sev 2) — COLORESCIENCE
+  - added: lycopodium clavatum whole
+  - removed: sodium benzoate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b6f906e-6620-48b0-9c39-0eb1c8dc1c63
+- **[US] ALL CALM CLINICAL REDNESS CORRECTOR SPF 50 (TITANIUM DIOXIDE AND ZINC OXIDE) LIQUID** (US:SPL-68b95e94-3686-4d11-9952-ec86394376ee, sev 2) — COLORESCIENCE
+  - added: iron oxide, pentylene glycol, polyhydroxystearic acid, sodium carboxymethyl beta-glucan (ds 0.65-0.85), sodium hydroxide
+  - removed: benzoic acid, cyclomethicone-4, dehydroacetic acid, polyhydroxystearic acid stearate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68b95e94-3686-4d11-9952-ec86394376ee
+- **[US] MINERAL CORRECTOR PALETTE SPF 20 SUNSCREEN (TITANIUM DIOXIDE AND ZINC OXIDE) POWDER** (US:SPL-ab70122f-bd68-4781-841f-dc83284e1403, sev 2) — COLORESCIENCE
+  - added: linalool
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab70122f-bd68-4781-841f-dc83284e1403
+- **[US] SUNFORGETTABLE TOTAL PROTECTION BRUSH-ON SHIELD SPF 50 (TITANIUM DIOXIDE AND ZINC OXIDE) POWDER** (US:SPL-c77357f1-7ada-4325-86f7-5ee801610f42, sev 2) — COLORESCIENCE
+  - added: lycopodium clavatum whole
+  - removed: sodium benzoate
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c77357f1-7ada-4325-86f7-5ee801610f42
+- **[US] EVEN UP SUNSCREEN SPF 50 (TITANIUM DIOXIDE AND ZINC OXIDE) LIQUID** (US:SPL-f9d375af-3c8b-4462-b729-fdd4be929284, sev 2) — COLORESCIENCE
+  - added: bidens pilosa whole, rheum rhaponticum root, sodium hydroxide
+  - removed: benzoic acid, dehydroacetic acid, dimethicone
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9d375af-3c8b-4462-b729-fdd4be929284
+- **[US] MINERAL TINTED SPF 30 (TITANIUM DIOXIDE, ZINC OXIDE) LOTION** (US:SPL-2f9e2252-fb54-363f-e063-6294a90aa7c9, sev 1) — BOTANICAL SCIENCE, INC.
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f9e2252-fb54-363f-e063-6294a90aa7c9
+- **[US] RMS REFRESH EYE BRIGHTENER SPF 30 BROAD SPECTRUM SUNSCREEN ADORE (ZINC OXIDE) EMULSION RMS REFRESH EYE BRIGHTENER SPF 30 BROAD SPECTRUM SUNSCREEN CHERISH (ZINC OXIDE) EMULSION RMS REFRESH EYE BRIGHTENER SPF 30 BROAD SPECTRUM SUNSCREEN HUSH (ZINC OXIDE) EMULSION RMS REFRESH EYE BRIGHTENER SPF 30 BROAD SPECTRUM SUNSCREEN SWOON (ZINC OXIDE) EMULSION** (US:SPL-3d386cc9-e097-dacf-e063-6294a90a8fe2, sev 1) — RMS ORGANICS LLC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d386cc9-e097-dacf-e063-6294a90a8fe2
+- **[US] MKMEN ADVANCED FACIAL HYDRATOR SUNSCREEN SPF 30 (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE, OXYBENZONE) LOTION** (US:SPL-484e92db-09a2-4e93-aa7e-d91dbda31555, sev 1) — MARY KAY INC.
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=484e92db-09a2-4e93-aa7e-d91dbda31555
+- **[US] CATCHYOUNG REJUVENATING CREAM (OCTINOXATE, TITANIUM DIOXIDE) CREAM** (US:SPL-6179fcbc-e9e1-d9c3-e063-6294a90a516b, sev 1) — BIOHERB CO., LTD.
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6179fcbc-e9e1-d9c3-e063-6294a90a516b

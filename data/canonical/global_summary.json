@@ -3,11 +3,11 @@
   "AU": 501,
   "CA": 1925,
   "KR": 143,
-  "US": 9373
+  "US": 9371
  },
- "total_products": 11530,
- "total_with_full_ingredients": 11459,
- "distinct_ingredients_after_normalisation": 6761,
+ "total_products": 11528,
+ "total_with_full_ingredients": 11457,
+ "distinct_ingredients_after_normalisation": 6763,
  "ingredients_present_in_every_jurisdiction": [
   "1,2-hexanediol",
   "acrylates copolymer",
@@ -159,123 +159,123 @@
  "top_ingredients": [
   [
    "water",
-   8476
+   8473
   ],
   [
    "glycerin",
-   6246
+   6244
   ],
   [
    "tocopheryl acetate",
-   4434
+   4439
   ],
   [
    "phenoxyethanol",
-   4431
+   4437
   ],
   [
    "dimethicone",
-   4274
+   4265
   ],
   [
    "tocopherol",
-   3813
+   3807
   ],
   [
    "caprylic/capric triglyceride",
-   3423
+   3422
   ],
   [
    "caprylyl glycol",
-   3358
+   3353
   ],
   [
    "xanthan gum",
-   3313
+   3306
   ],
   [
    "ethylhexylglycerin",
-   3020
+   3028
   ],
   [
    "disodium edta",
-   2898
+   2895
   ],
   [
    "butyloctyl salicylate",
-   2793
+   2804
   ],
   [
    "silica",
-   2729
+   2720
   ],
   [
    "iron oxide",
-   2557
+   2550
   ],
   [
    "butylene glycol",
-   2472
+   2470
   ],
   [
    "polyhydroxystearic acid",
-   2378
+   2383
   ],
   [
    "aloe barbadensis leaf",
-   2301
+   2302
   ],
   [
    "triethoxycaprylylsilane",
-   2274
+   2278
   ],
   [
    "cetearyl alcohol",
-   2163
+   2164
   ],
   [
    "stearic acid",
-   2039
+   2038
   ],
   [
    "sodium chloride",
-   1854
+   1846
   ],
   [
    "propanediol",
-   1760
+   1757
   ],
   [
    "alkyl (c12-15) benzoate",
-   1702
+   1698
   ],
   [
    "alcohol",
-   1480
+   1481
   ],
   [
    "mica",
-   1430
+   1432
   ],
   [
    "glyceryl monostearate",
-   1423
+   1418
   ],
   [
    "tetrahexyldecyl ascorbate",
-   1346
+   1341
   ],
   [
    "shea butter",
-   1331
+   1334
   ],
   [
    "1,2-hexanediol",
-   1326
+   1316
   ],
   [
    "cetyl alcohol",
-   1216
+   1204
   ],
   [
    "pentylene glycol",
@@ -283,11 +283,11 @@
   ],
   [
    "sodium benzoate",
-   1168
+   1164
   ],
   [
    "peg-100 stearate",
-   1149
+   1147
   ],
   [
    "potassium sorbate",
@@ -295,23 +295,23 @@
   ],
   [
    "dimethicone/vinyl dimethicone crosspolymer (soft particle)",
-   1085
+   1089
   ],
   [
    "propylene glycol",
-   1084
+   1083
   ],
   [
    "niacinamide",
-   1084
-  ],
-  [
-   "lecithin",
-   1060
+   1081
   ],
   [
    "titanium dioxide",
-   1058
+   1063
+  ],
+  [
+   "lecithin",
+   1061
   ],
   [
    "cyclomethicone-5",
@@ -329,7 +329,7 @@
    "zinc_median_percent": 22.75,
    "zinc_median_is_estimate": false,
    "publishes": "actives with mg/g, excipients alphabetical (hand-read from PDFs)",
-   "last_verified": "2026-12-21",
+   "last_verified": "2026-12-22",
    "shared_formulation": {
     "clusters": 86,
     "products": 233,
@@ -365,7 +365,7 @@
    "zinc_median_percent": 19.2,
    "zinc_median_is_estimate": false,
    "publishes": "no concentrations; full list in legally-mandated descending order",
-   "last_verified": "2026-12-21",
+   "last_verified": "2026-12-22",
    "shared_formulation": {
     "clusters": 11,
     "products": 23,
@@ -374,21 +374,21 @@
    }
   },
   "US": {
-   "products": 9373,
-   "with_full_ingredients": 9315,
-   "mineral_only": 3824,
-   "licence_or_listing_active": 9373,
+   "products": 9371,
+   "with_full_ingredients": 9313,
+   "mineral_only": 3828,
+   "licence_or_listing_active": 9371,
    "baby_labelled": 575,
    "median_ingredients": 25,
    "zinc_median_percent": 13.2,
    "zinc_median_is_estimate": true,
    "publishes": "label-verified inactive list (printed Drug Facts + SPL table, label order) from the US release; active % w/w from the printed Drug Facts panel",
-   "last_verified": "2026-12-21",
+   "last_verified": "2026-12-22",
    "shared_formulation": {
     "clusters": 827,
-    "products": 2652,
-    "cross_company_clusters": 327,
-    "cross_company_products": 1149
+    "products": 2655,
+    "cross_company_clusters": 329,
+    "cross_company_products": 1160
    }
   }
  },
