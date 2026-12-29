@@ -529,3 +529,40 @@
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=484e92db-09a2-4e93-aa7e-d91dbda31555
 - **[US] CATCHYOUNG REJUVENATING CREAM (OCTINOXATE, TITANIUM DIOXIDE) CREAM** (US:SPL-6179fcbc-e9e1-d9c3-e063-6294a90a516b, sev 1) — BIOHERB CO., LTD.
   - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6179fcbc-e9e1-d9c3-e063-6294a90a516b
+
+## 2026-12-29
+
+- **[US] COLORESCIENCE TOTAL PROTECTION NO SHOW MINERAL SUNSCREEN (ZINC OXIDE) LOTION** (US:SPL-00d8bf32-aecd-22da-e063-6294a90a7567, sev 2) — COLORESCIENCE
+  - added: c13-15 alkane, caprylic/capric triglyceride, caprylyl glycol, caprylyl methicone, lauryl peg-10 tris(trimethylsiloxy)silylethyl dimethicone, lecithin, sunflower
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00d8bf32-aecd-22da-e063-6294a90a7567
+- **[US] MINERAL SUNSTICK (ZINC SPF STICK) STICK** (US:SPL-29e41fe8-4e17-dbaa-e063-6294a90a4a10, sev 2) — TUBBY TODD
+  - added: beta-sitosterol, citric acid monohydrate, squalene
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29e41fe8-4e17-dbaa-e063-6294a90a4a10
+- **[US] MINERAL SUNSCREEN (ZINC OXIDE SPF 50) CREAM** (US:SPL-29e487da-5312-8192-e063-6294a90ad809, sev 2) — TUBBY TODD
+  - added: beta-sitosterol, squalane, sunflower oil
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29e487da-5312-8192-e063-6294a90ad809
+- **[US] WELL PEOPLE DAYGLEAMER LIQUID MINERAL SUNSCREEN SPF 34 (ZINC OXIDE) LOTION** (US:SPL-2c7621e9-0f1d-4712-e063-6294a90abd64, sev 2) — E.L.F. COSMETICS, INC.
+  - added: aloe barbadensis leaf juice, citral, citrus aurantium fruit oil, citrus aurantium peel oil, linalool
+  - removed: aloe barbadensis leaf, sorbitan oleate decylglucoside crosspolymer
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c7621e9-0f1d-4712-e063-6294a90abd64
+- **[US] PREQUEL SUN BARRIER MINERAL SUNSCREEN BROAD SPECTRUM SPF 50 (MINERAL SUNSCREEN) CREAM** (US:SPL-cd35ae20-d5b7-479d-8a5e-0278eae9e83c, sev 2) — THE CENTER BRANDS, LLC
+  - added: caprylic/capric/linoleic triglyceride
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd35ae20-d5b7-479d-8a5e-0278eae9e83c
+- **[US] THE ORDINARY UV FILTERS SPF 45 SERUM (HOMOSALATE, OCTOCRYLENE, AVOBENZONE, OCTISALATE) EMULSION** (US:SPL-10cde253-26ee-b97d-e063-6394a90a8302, sev 1) — DECIEM
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10cde253-26ee-b97d-e063-6394a90a8302
+- **[US] REPAIRWEAR UPLIFTING FIRMING BROAD SPECTUM SPF 15 - NORMAL COMBO TO COMBINATION OILY (OCTINOXATE, OCTISALATE, AND TITANIUM DIOXIDE) CREAM** (US:SPL-10edc0c1-9359-4c7a-a56e-bad06fea0056, sev 1) — CLINIQUE LABORATORIES LLC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10edc0c1-9359-4c7a-a56e-bad06fea0056
+- **[US] REPAIRWEAR LASER FOCUS SPF 15 LINE SMOOTHING CO/O (OCTINOXATE, TITANIUM DIOXIDE) CREAM** (US:SPL-10f7ec01-541b-a15a-e063-6294a90aa9df, sev 1) — CLINIQUE LABORATORIES LLC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10f7ec01-541b-a15a-e063-6294a90aa9df
+- **[US] BYOMA MOISTURIZING SUNSCREEN SPF 30 (AVOBENZONE, HOMOSALATE, OCTISALATE) GEL** (US:SPL-25de7939-3b18-7f9e-e063-6394a90a23a9, sev 1) — BYOMA LIMITED
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25de7939-3b18-7f9e-e063-6394a90a23a9
+- **[US] TIBENA ALWAYS REAL SUN BLOCK UV SPF 45 (AVOBENZONE, ETHYLHEXYL SALICYLATE, HOMOSALATE, OCTOCRYLENE) CREAM** (US:SPL-2aafbd33-710a-201e-e063-6294a90ab1bb, sev 1) — KONAD CO LTD
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2aafbd33-710a-201e-e063-6294a90ab1bb
+- **[US] NIDA INVISIBLE FIT SUN STICK (SUN STICK) STICK** (US:SPL-49eca4f2-aae3-a0d5-e063-6394a90ab25f, sev 1) — PROSO CORP
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49eca4f2-aae3-a0d5-e063-6394a90ab25f
+- **[US] EUCERIN RADIANT TONE TINTED SUNSCREEN SPF 50 (AVOBENZENE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 10%) LOTION** (US:SPL-596a4204-3d29-9023-e063-6294a90ad99e, sev 1) — BEIERSDORF INC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=596a4204-3d29-9023-e063-6294a90ad99e
+- **[US] EUCERIN SENSITIVE MINERAL SPF 50 SUNSCREEN (ZINC OXIDE) LOTION** (US:SPL-cdb25154-e4e3-efc7-e053-2a95a90a2df6, sev 1) — BEIERSDORF INC
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cdb25154-e4e3-efc7-e053-2a95a90a2df6
+- **[US] MINERAL MIST SPF-50 (TITANIUM DIOXIDE, ZINC OXIDE) SPRAY** (US:SPL-dca54a19-af25-ce47-e053-2a95a90a22db, sev 1) — TUBBY TODD
+  - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dca54a19-af25-ce47-e053-2a95a90a22db
